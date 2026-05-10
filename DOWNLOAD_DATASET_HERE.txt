@@ -1,0 +1,26 @@
+DATASET DOWNLOAD INSTRUCTIONS
+==============================
+
+Dataset: TMDB 5000 Movie Dataset
+
+Step 1: Go to this Kaggle link:
+        https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
+
+Step 2: Click "Download" (requires free Kaggle account)
+
+Step 3: You will get a zip with two CSV files:
+        - tmdb_5000_movies.csv
+        - tmdb_5000_credits.csv
+
+Step 4: Place BOTH files in this dataset/ folder:
+
+  dataset/
+  ├── tmdb_5000_movies.csv     ← HERE
+  └── tmdb_5000_credits.csv    ← HERE
+
+Step 5: Run the pipeline:
+  python train.py       (builds all models, takes ~5-10 min)
+  python app.py         (starts web app at http://127.0.0.1:5000)
+
+NOTE: train.py must complete before app.py will work.
+      It saves models/recommendation_model.pkl
